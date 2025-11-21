@@ -1,0 +1,390 @@
+[
+  {
+    "nome": "JavaScript",
+    "ano": 1995,
+    "descrição": "Linguagem de script de alto nível, essencial para o desenvolvimento web moderno. Roda diretamente no navegador (front-end) e também no servidor (back-end) com Node.js. É a base para frameworks populares como React, Angular e Vue.js.<br><br><strong>Aplicações:</strong> Desenvolvimento web front-end e back-end, aplicações mobile (com React Native), automação de tarefas.<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code, WebStorm.",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+  },
+  {
+    "nome": "Python",
+    "ano": 1991,
+    "descrição": "Linguagem de alto nível, interpretada, com uma sintaxe limpa e legível que enfatiza a produtividade. É extremamente versátil e possui um vasto ecossistema de bibliotecas.<br><br><strong>Aplicações:</strong> Ciência de Dados (Pandas, NumPy), Inteligência Artificial (TensorFlow, PyTorch), desenvolvimento web (Django, Flask), automação de scripts e DevOps.<br><br><strong>IDEs Aconselhadas:</strong> PyCharm, Visual Studio Code (com extensões Python).",
+    "link": "https://docs.python.org/3",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+  },
+  {
+    "nome": "Java",
+    "ano": 1995,
+    "descrição": "Linguagem de programação orientada a objetos, compilada e de propósito geral, conhecida pelo seu lema 'write once, run anywhere' (escreva uma vez, rode em qualquer lugar) graças à JVM (Java Virtual Machine). É robusta, segura e escalável.<br><br><strong>Aplicações:</strong> Sistemas corporativos de grande escala, desenvolvimento de aplicativos Android nativos, aplicações web (com Spring Boot), Big Data.<br><br><strong>IDEs Aconselhadas:</strong> IntelliJ IDEA, Eclipse, VS Code (com extensões Java).",
+    "link": "https://docs.oracle.com/en/java/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+  },
+  {
+    "nome": "C#",
+    "ano": 2000,
+    "descrição": "Linguagem moderna, orientada a objetos e desenvolvida pela Microsoft como parte da plataforma .NET. Combina a produtividade de linguagens como Visual Basic com o poder do C++. É fortemente tipada e versátil.<br><br><strong>Aplicações:</strong> Desenvolvimento de jogos (com a engine Unity), aplicações desktop para Windows (WPF, WinForms), serviços web (ASP.NET Core), aplicações mobile (com Xamarin/MAUI).<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio, JetBrains Rider, VS Code (com extensões C#).",
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
+  },
+  {
+    "nome": "TypeScript",
+    "ano": 2012,
+    "descrição": "Um superset de JavaScript desenvolvido pela Microsoft que adiciona tipagem estática opcional ao código. Isso ajuda a detectar erros em tempo de desenvolvimento e melhora a manutenibilidade de projetos grandes. Todo código JavaScript válido é também um código TypeScript válido.<br><br><strong>Aplicações:</strong> Aplicações web de grande escala (especialmente com Angular ou React), bibliotecas e frameworks, desenvolvimento back-end com Node.js.<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code (suporte nativo excelente), WebStorm.",
+    "link": "https://www.typescriptlang.org/docs/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+  },
+  {
+    "nome": "Go",
+    "ano": 2009,
+    "descrição": "Linguagem de programação compilada e de código aberto criada pelo Google. Foi projetada para ser simples, eficiente e confiável, com um forte suporte para concorrência (goroutines e channels), sendo ideal para programação de sistemas e serviços de rede.<br><br><strong>Aplicações:</strong> Ferramentas de linha de comando (CLI), serviços de back-end de alta performance, microserviços, ferramentas de DevOps (como Docker e Kubernetes).<br><br><strong>IDEs Aconselhadas:</strong> GoLand, Visual Studio Code (com a extensão Go).",
+    "link": "https://go.dev/doc/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg"
+  },
+  {
+    "nome": "Rust",
+    "ano": 2010,
+    "descrição": "Linguagem de programação de sistemas que se concentra em segurança de memória, velocidade e concorrência. Seu principal diferencial é o 'borrow checker', que garante a segurança de memória em tempo de compilação sem a necessidade de um garbage collector.<br><br><strong>Aplicações:</strong> Sistemas operacionais, desenvolvimento de jogos, drivers de dispositivo, WebAssembly (Wasm), sistemas embarcados e serviços de back-end críticos.<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code (com a extensão rust-analyzer), CLion (com o plugin Rust).",
+    "link": "https://www.rust-lang.org/learn",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Rust_programming_language_black_logo.svg"
+  },
+  {
+    "nome": "Swift",
+    "ano": 2014,
+    "descrição": "Linguagem de programação poderosa e intuitiva criada pela Apple para o desenvolvimento de aplicativos para iOS, iPadOS, macOS, watchOS e tvOS. É projetada para ser segura, rápida e expressiva, com uma sintaxe moderna e fácil de aprender.<br><br><strong>Aplicações:</strong> Desenvolvimento de aplicativos para todo o ecossistema Apple, desenvolvimento do lado do servidor (usando frameworks como Vapor).<br><br><strong>IDEs Aconselhadas:</strong> Xcode (a IDE oficial da Apple).",
+    "link": "https://developer.apple.com/swift/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg"
+  },
+  {
+    "nome": "Kotlin",
+    "ano": 2011,
+    "descrição": "Linguagem de programação moderna, concisa e segura, desenvolvida pela JetBrains. É 100% interoperável com Java e a JVM, o que permite a migração gradual de projetos. Desde 2019, é a linguagem preferencial do Google para o desenvolvimento Android.<br><br><strong>Aplicações:</strong> Desenvolvimento de aplicativos Android, desenvolvimento back-end (com Ktor ou Spring Boot), aplicações multiplataforma (com Kotlin Multiplatform).<br><br><strong>IDEs Aconselhadas:</strong> IntelliJ IDEA, Android Studio.",
+    "link": "https://kotlinlang.org/docs/home.html",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg"
+  },
+  {
+    "nome": "React",
+    "descrição": "Biblioteca JavaScript para construção de interfaces de usuário baseadas em componentes declarativos.<br><br><strong>Aplicações:</strong> Single-Page Applications (SPAs), interfaces de usuário para web e mobile (com React Native), sites estáticos (com Gatsby).<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code, WebStorm.",
+    "ano": 2013,
+    "link": "https://reactjs.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    "tags": [
+      "frontend",
+      "biblioteca",
+      "UI",
+      "web"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descrição": "Framework progressivo para a construção de interfaces de usuário de página única e aplicações web.<br><br><strong>Aplicações:</strong> SPAs, interfaces de usuário interativas, prototipagem rápida, integração em projetos existentes.<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code (com a extensão Volar), WebStorm.",
+    "ano": 2014,
+    "link": "https://vuejs.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg",
+    "tags": [
+      "frontend",
+      "framework",
+      "MVVM",
+      "web"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descrição": "Framework completo, mantido pelo Google, para construir aplicações web e móveis escaláveis e complexas.<br><br><strong>Aplicações:</strong> Aplicações web corporativas de grande porte, SPAs complexas, Progressive Web Apps (PWAs).<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code (com Angular Language Service), WebStorm.",
+    "ano": 2016,
+    "link": "https://angular.io/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg",
+    "tags": [
+      "frontend",
+      "framework",
+      "SPA",
+      "Google"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descrição": "Ambiente de execução de código baseado no motor V8 do Chrome para construir aplicações de rede escaláveis e backends.<br><br><strong>Aplicações:</strong> APIs RESTful, microserviços, aplicações de tempo real (chats, jogos), ferramentas de linha de comando.<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code, WebStorm.",
+    "ano": 2009,
+    "link": "https://nodejs.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+    "tags": [
+      "backend",
+      "runtime",
+      "assíncrono",
+      "servidor"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descrição": "Banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade horizontal.<br><br><strong>Aplicações:</strong> Catálogos de produtos, perfis de usuário, sistemas de gerenciamento de conteúdo, aplicações de Big Data.<br><br><strong>IDEs Aconselhadas:</strong> MongoDB Compass, DataGrip, Visual Studio Code (com extensões).",
+    "ano": 2009,
+    "link": "https://www.mongodb.com/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+    "tags": [
+      "banco_de_dados",
+      "NoSQL",
+      "documento",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descrição": "Sistema gerenciador de banco de dados objeto-relacional de código aberto, robusto e extensível.<br><br><strong>Aplicações:</strong> Sistemas transacionais (financeiros, e-commerce), aplicações geoespaciais (com PostGIS), data warehousing.<br><br><strong>IDEs Aconselhadas:</strong> DBeaver, DataGrip, pgAdmin.",
+    "ano": 1996,
+    "link": "https://www.postgresql.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
+    "tags": [
+      "banco_de_dados",
+      "relacional",
+      "SQL",
+      "open_source"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descrição": "Plataforma de contêinerização que permite desenvolver, enviar e executar aplicações em ambientes isolados.<br><br><strong>Aplicações:</strong> Ambientes de desenvolvimento padronizados, pipelines de CI/CD, implantação de microserviços.<br><br><strong>Integração:</strong> Visual Studio Code (com a extensão Docker), IntelliJ IDEA, Eclipse.",
+    "ano": 2013,
+    "link": "https://www.docker.com/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+    "tags": [
+      "contêiner",
+      "DevOps",
+      "virtualização",
+      "ferramentas"
+    ]
+  },
+  {
+    "nome": "Kubernetes (K8s)",
+    "descrição": "Sistema de código aberto para automatizar a implantação, escalonamento e gerenciamento de aplicações em contêineres.<br><br><strong>Aplicações:</strong> Orquestração de contêineres em escala, gerenciamento de aplicações distribuídas, implantações multi-cloud.<br><br><strong>Ferramentas:</strong> Gerenciado via `kubectl` e dashboards como Lens e k9s. Integração com VS Code.",
+    "ano": 2014,
+    "link": "https://kubernetes.io/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg",
+    "tags": [
+      "orquestração",
+      "DevOps",
+      "cloud_native",
+      "infraestrutura"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descrição": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de nuvem de forma declarativa.<br><br><strong>Aplicações:</strong> Provisionamento de infraestrutura em nuvens (AWS, Azure, GCP), gerenciamento de configurações de múltiplos provedores.<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code (com a extensão da HashiCorp), GoLand.",
+    "ano": 2014,
+    "link": "https://www.terraform.io/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg",
+    "tags": [
+      "IaC",
+      "DevOps",
+      "nuvem",
+      "automação"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descrição": "Compilador que transforma componentes em código Vanilla DOM altamente eficiente em tempo de build, minimizando overhead de runtime.<br><br><strong>Aplicações:</strong> Dashboards de visualização de dados, sites estáticos de alta performance, aplicações com restrições de recursos.<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code (com a extensão Svelte for VS Code).",
+    "ano": 2016,
+    "link": "https://svelte.dev/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg",
+    "tags": [
+      "frontend",
+      "framework",
+      "compilador",
+      "web"
+    ]
+  },
+  {
+    "nome": "PHP",
+    "descrição": "Linguagem de script de uso geral, amplamente utilizada para desenvolvimento web server-side.<br><br><strong>Aplicações:</strong> Sistemas de gerenciamento de conteúdo (WordPress, Drupal), e-commerce (Magento), scripts de servidor.<br><br><strong>IDEs Aconselhadas:</strong> PhpStorm, Visual Studio Code (com extensões PHP).",
+    "ano": 1995,
+    "link": "https://www.php.net/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg",
+    "tags": [
+      "linguagem_de_programação",
+      "backend",
+      "web_server",
+      "script"
+    ]
+  },
+  {
+    "nome": "Laravel",
+    "descrição": "Framework PHP MVC que facilita o desenvolvimento de aplicações web robustas e expressivas, com sintaxe elegante.<br><br><strong>Aplicações:</strong> Aplicações web completas, APIs RESTful, sistemas de e-commerce, portais de conteúdo.<br><br><strong>IDEs Aconselhadas:</strong> PhpStorm, Visual Studio Code (com extensões para Laravel).",
+    "ano": 2011,
+    "link": "https://laravel.com/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg",
+    "tags": [
+      "framework",
+      "PHP",
+      "backend",
+      "MVC"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descrição": "Framework de React para produção que habilita renderização no lado do servidor (SSR) e geração estática de sites (SSG).<br><br><strong>Aplicações:</strong> Sites de e-commerce, blogs, sites de marketing, aplicações web com SEO otimizado.<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code, WebStorm.",
+    "ano": 2016,
+    "link": "https://nextjs.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+    "tags": [
+      "framework",
+      "frontend",
+      "SSR",
+      "React"
+    ]
+  },
+  {
+    "nome": "Express.js",
+    "descrição": "Framework minimalista e flexível para Node.js, amplamente utilizado para construir APIs e aplicações web simples.<br><br><strong>Aplicações:</strong> APIs RESTful, microserviços, middleware para aplicações Node.js maiores.<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code, WebStorm.",
+    "ano": 2010,
+    "link": "https://expressjs.com/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
+    "tags": [
+      "framework",
+      "backend",
+      "Node.js",
+      "API"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descrição": "Plataforma de streaming de eventos distribuída e tolerante a falhas, usada para pipelines de dados em tempo real.<br><br><strong>Aplicações:</strong> Processamento de logs, rastreamento de atividades de usuários, pipelines de ETL, sistemas de mensageria.<br><br><strong>Ferramentas:</strong> Conduktor, Kafdrop, integração com IntelliJ/VS Code.",
+    "ano": 2011,
+    "link": "https://kafka.apache.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg",
+    "tags": [
+      "streaming",
+      "big_data",
+      "mensagens",
+      "distribuído"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descrição": "Armazenamento de estrutura de dados em memória (in-memory) usado primariamente como cache e broker de mensagens.<br><br><strong>Aplicações:</strong> Cache de alta velocidade, gerenciamento de sessões de usuário, filas de tarefas, leaderboards em tempo real.<br><br><strong>Ferramentas:</strong> RedisInsight, Medis, integração com DataGrip.",
+    "ano": 2009,
+    "link": "https://redis.io/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg",
+    "tags": [
+      "banco_de_dados",
+      "cache",
+      "NoSQL",
+      "in_memory"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descrição": "Linguagem de consulta para APIs que permite aos clientes solicitar exatamente os dados necessários, evitando over-fetching.<br><br><strong>Aplicações:</strong> APIs para aplicações mobile, microserviços com front-ends agregados, substituição de APIs REST tradicionais.<br><br><strong>Ferramentas:</strong> Apollo Studio, GraphiQL, Postman.",
+    "ano": 2015,
+    "link": "https://graphql.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg",
+    "tags": [
+      "API",
+      "query_language",
+      "backend",
+      "comunicação"
+    ]
+  },
+  {
+    "nome": "Solidity",
+    "descrição": "Linguagem de programação orientada a objetos para escrever contratos inteligentes na blockchain Ethereum e outras redes compatíveis.<br><br><strong>Aplicações:</strong> Finanças Descentralizadas (DeFi), Tokens Não Fungíveis (NFTs), Organizações Autônomas Descentralizadas (DAOs).<br><br><strong>IDEs Aconselhadas:</strong> Remix IDE (online), Visual Studio Code (com a extensão Solidity).",
+    "ano": 2014,
+    "link": "https://soliditylang.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg",
+    "tags": [
+      "linguagem_de_programação",
+      "blockchain",
+      "contratos_inteligentes",
+      "Ethereum"
+    ]
+  },
+  {
+    "nome": "Jenkins",
+    "descrição": "Servidor de automação de código aberto para Continuous Integration e Continuous Delivery (CI/CD).<br><br><strong>Aplicações:</strong> Automação de builds, testes e deployments de software, criação de pipelines de CI/CD complexos.<br><br><strong>Integração:</strong> Gerenciado via interface web, se integra com todas as principais IDEs e ferramentas de versionamento.",
+    "ano": 2011,
+    "link": "https://www.jenkins.io/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg",
+    "tags": [
+      "CI_CD",
+      "automação",
+      "DevOps",
+      "ferramentas"
+    ]
+  },
+  {
+    "nome": "Elasticsearch",
+    "descrição": "Motor de busca e análise distribuído, usado para logging, métricas e buscas complexas em grandes volumes de dados.<br><br><strong>Aplicações:</strong> Busca de texto completo em sites, análise de logs e métricas (com o Elastic Stack), monitoramento de aplicações (APM).<br><br><strong>Ferramentas:</strong> Kibana (para visualização), integração com IDEs para consultas.",
+    "ano": 2010,
+    "link": "https://www.elastic.co/elasticsearch/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elasticsearch/elasticsearch-original.svg",
+    "tags": [
+      "busca",
+      "NoSQL",
+      "análise",
+      "big_data"
+    ]
+  },
+  {
+    "nome": "Vite",
+    "descrição": "Ferramenta de desenvolvimento frontend que utiliza módulos ES nativos para servir código, visando carregamento instantâneo.<br><br><strong>Aplicações:</strong> Servidor de desenvolvimento rápido para frameworks (React, Vue, Svelte), build de produção otimizado.<br><br><strong>Integração:</strong> Usado via linha de comando, se integra perfeitamente com VS Code e WebStorm.",
+    "ano": 2020,
+    "link": "https://vitejs.dev/",
+    "imagem": "https://cdn.worldvectorlogo.com/logos/vitejs.svg",
+    "tags": [
+      "build_tool",
+      "frontend",
+      "desenvolvimento",
+      "tooling"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descrição": "Kit de desenvolvimento de UI do Google para construir aplicações compiladas nativamente para mobile, web e desktop a partir de uma única base de código.<br><br><strong>Aplicações:</strong> Aplicativos mobile para Android e iOS, aplicações web (PWAs), aplicações desktop (Windows, macOS, Linux).<br><br><strong>IDEs Aconselhadas:</strong> Android Studio, Visual Studio Code (com a extensão Flutter).",
+    "ano": 2017,
+    "link": "https://flutter.dev/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg",
+    "tags": [
+      "mobile",
+      "framework",
+      "UI",
+      "cross_platform"
+    ]
+  },
+  {
+    "nome": "Dart",
+    "descrição": "Linguagem de programação otimizada para UI, desenvolvida pelo Google, usada como base para o framework Flutter.<br><br><strong>Aplicações:</strong> Desenvolvimento mobile com Flutter, aplicações web, scripts de servidor.<br><br><strong>IDEs Aconselhadas:</strong> Android Studio, Visual Studio Code (com a extensão Dart).",
+    "ano": 2011,
+    "link": "https://dart.dev/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg",
+    "tags": [
+      "linguagem_de_programação",
+      "Google",
+      "UI",
+      "AOT_JIT"
+    ]
+  },
+  {
+    "nome": "SQLAlchemy",
+    "descrição": "Mapeador Objeto-Relacional (ORM) para Python, fornecendo um conjunto robusto de padrões de persistência para bases de dados.<br><br><strong>Aplicações:</strong> Camada de acesso a dados em aplicações web com Flask ou FastAPI, scripts de migração de dados, automação de tarefas com bancos de dados.<br><br><strong>IDEs Aconselhadas:</strong> PyCharm, Visual Studio Code.",
+    "ano": 2006,
+    "link": "https://www.sqlalchemy.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg",
+    "tags": [
+      "ORM",
+      "banco_de_dados",
+      "persistência",
+      "biblioteca"
+    ]
+  },
+  {
+    "nome": "Haskell",
+    "descrição": "Linguagem de programação puramente funcional, tipada estaticamente, com avaliação lazy, usada para pesquisa e sistemas robustos.<br><br><strong>Aplicações:</strong> Compiladores e DSLs, sistemas distribuídos, análise de dados, verificação formal de software.<br><br><strong>IDEs Aconselhadas:</strong> Visual Studio Code (com a extensão Haskell), Emacs, Vim.",
+    "ano": 1990,
+    "link": "https://www.haskell.org/",
+    "imagem": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haskell/haskell-original.svg",
+    "tags": [
+      "linguagem_de_programação",
+      "funcional",
+      "acadêmica",
+      "forte_tipagem"
+    ]
+  }
+]
